@@ -1,0 +1,10 @@
+input{
+    width: 35 rem;
+    background-color:rgb(191, 171, 171);
+    border: none;
+    color:white;
+    border-radius: 8px;
+}
+input:focus{
+  outline: none;   
+}
